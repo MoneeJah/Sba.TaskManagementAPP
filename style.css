@@ -1,0 +1,95 @@
+/* General page styling */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f0f4f8;
+  color: #333;
+  margin: 0;
+  padding: 20px;
+  line-height: 1.5;
+}
+
+h1, h2 {
+  text-align: center;
+  color: #1e3a8a;
+}
+
+/* Inputs and buttons */
+input, select, button {
+  padding: 8px 12px;
+  margin: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+input:focus, select:focus {
+  border-color: #1e3a8a;
+  box-shadow: 0 0 5px rgba(30, 58, 138, 0.3);
+}
+
+button {
+  background-color: #1e3a8a;
+  color: white;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #3b82f6;
+}
+
+/* Task table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 12px 15px;
+  text-align: left;
+}
+
+th {
+  background-color: #1e40af;
+  color: white;
+  font-weight: 600;
+}
+
+tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+tr:hover {
+  background-color: #e0f2fe;
+  transition: background-color 0.2s;
+}
+
+/* Status badges */
+.status-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 12px;
+  color: white;
+  font-weight: 600;
+  font-size: 12px;
+  text-align: center;
+  min-width: 70px;
+}
+
+.status-in-progress { background-color: #f59e0b; }
+.status-completed { background-color: #10b981; }
+.status-overdue { background-color: #ef4444; }
+
+/* Responsive */
+@media (max-width: 768px) {
+  table, th, td { font-size: 12px; }
+  input, select, button { width: 100%; margin: 5px 0; }
+}
