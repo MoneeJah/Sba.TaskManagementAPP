@@ -1,0 +1,5 @@
+My App is a cool way to monitor tasks date of completion or date planned for completion. I created a drop down to select dates and the status of the tasks. Also each status is saved and listed. I also created a category list that can develop with each vist.
+Challenges faced during the project. I faced challanges regarding comprehending my requirements for this project. I found myself adding unnecesary things that I didnt need. An example would be my drop down for "in progress and completed" wasnt needed. Rubric clearly states "via drop down or button and I read it as both initially. Each project I want to execute my very best and I know comprehension is the first step in that. 
+How you approached solving those challenges. I approach solving my challenges by reading for clarity. I took it upon myself to read the entire overview again before beginning my 
+What you would improve if given more time.
+I would most definitely spruce up the color scheme and make it more pretty, however I felt this sba was very subtle and to the point. It was important that I made it simple but ornate.
